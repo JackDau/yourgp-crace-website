@@ -3934,3 +3934,10 @@ footer p a:not([class]), footer li a:not([class]) {
 	color: #333;
 	font-style: italic;
 }
+
+/* Doctors page: same photo height on every card */
+.page-id-21 .staff-member .top-content img {
+	aspect-ratio: 35 / 34;
+	object-fit: cover;
+	height: auto;
+}
